@@ -4,17 +4,27 @@ A web app that **listens through your microphone** and recognises sounds in real
 
 Built while learning during the **Moonlight Machine Learning Workshop** (trainer: Naveen).
 
-## Demo
+<p align="center"><picture><source media="(max-width: 600px)" srcset=".github/readme/short-phone.webp"><img src=".github/readme/short.webp" width="100%" alt="Can a web page react to a clap? I trained the sound model with Teachable Machine. Listens through the microphone, live in the browser. A clap switches the screen between light and dark."></picture></p>
+
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-1-phone.webp"><img src=".github/readme/title-1.webp" width="100%" alt="Demo"></picture></h3>
 
 Watch **`Audio Project.mp4`** in this repo to see it running live.
 
-## How it works
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-2-phone.webp"><img src=".github/readme/title-2.webp" width="100%" alt="How it works"></picture></h3>
 
 The microphone input is classified continuously by a Teachable Machine sound model. When it hears a **clap**, the screen switches state (light/dark), and the current sound and confidence are displayed.
 
-## Tech Stack
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-3-phone.webp"><img src=".github/readme/title-3.webp" width="100%" alt="Tech Stack"></picture></h3>
 
 [Google Teachable Machine](https://teachablemachine.withgoogle.com/) (model training) · [ml5.js](https://ml5js.org/) (`soundClassifier`) · [p5.js](https://p5js.org/) (canvas, webcam, sound) · JavaScript
+
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-4-phone.webp"><img src=".github/readme/title-4.webp" width="100%" alt="What I learned"></picture></h3>
+
+- Training a custom ML model without code using Teachable Machine
+- Loading a trained model in the browser and running predictions in real time
+- Turning predictions into interactive output (visuals and sound)
+
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-5-phone.webp"><img src=".github/readme/title-5.webp" width="100%" alt="For developers"></picture></h3>
 
 <details>
 <summary><b>Run it</b></summary>
@@ -30,12 +40,6 @@ The microphone input is classified continuously by a Teachable Machine sound mod
 Or publish it free with **GitHub Pages**: *Settings → Pages → Deploy from branch → `main`*.
 
 </details>
-
-## What I learned
-
-- Training a custom ML model without code using Teachable Machine
-- Loading a trained model in the browser and running predictions in real time
-- Turning predictions into interactive output (visuals and sound)
 
 ---
 
